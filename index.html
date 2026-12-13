@@ -240,7 +240,7 @@ html,body,*{touch-action:pan-x pan-y}
 /* raised (3D) white boxes, same as McGill app */
 .card,.ind,.errbox{background-image:linear-gradient(180deg,rgba(255,255,255,0) 0%,rgba(0,0,40,.03) 100%)!important;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 6px 14px rgba(0,0,0,.10),0 2px 4px rgba(0,0,0,.06)!important}
 /* raised boxes at night */
-@media (prefers-color-scheme: dark){.card,.ind,.errbox{background-image:none!important;box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 6px 14px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.4)!important}}
+@media (prefers-color-scheme: dark){.card,.ind,.errbox{background-image:linear-gradient(180deg,rgba(255,255,255,.09) 0%,rgba(255,255,255,.02) 55%,rgba(0,0,0,.12) 100%)!important;box-shadow:0 1px 0 rgba(255,255,255,.16) inset,0 -1px 0 rgba(0,0,0,.35) inset,0 0 0 .5px rgba(255,255,255,.06),0 8px 18px rgba(0,0,0,.9),0 2px 4px rgba(0,0,0,.6)!important}}
 </style>
 <script>["gesturestart","gesturechange","gestureend"].forEach(function(e){document.addEventListener(e,function(ev){ev.preventDefault();},{passive:false});});document.addEventListener("touchmove",function(ev){if(ev.touches&&ev.touches.length>1)ev.preventDefault();},{passive:false});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -255,7 +255,7 @@ html,body,*{touch-action:pan-x pan-y}
 
 <div id="brief"><div class="loading">브리핑 불러오는 중…</div></div>
 <footer id="foot"></footer>
-<div class="ver">Brief v3.11 · 2026-12-12</div>
+<div class="ver">Brief v3.12 · 2026-12-12</div>
 </div>
 
 <script>
